@@ -2,7 +2,7 @@
 
 This a cumulative repo for leetcode solution mainly in cpp and with their proper explanation. 
 
-![banner](https://raw.githubusercontent.com/imsudip/leetcode-journey/master/banner.png)
+![banner](https://raw.githubusercontent.com/imsudip/leetcode-journey/master/hacktober.png)
 
 ### Read The [Contribution Guide](https://github.com/imsudip/leetcode-journey/blob/master/CONTRIBUTING.md) and [Code of Conduct](https://github.com/imsudip/leetcode-journey/blob/master/CONTRIBUTING.md#code-of-conduct) before creating a pull request.
 
